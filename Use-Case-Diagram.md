@@ -1,0 +1,1 @@
+![Use Case Diagram](https://raw.githubusercontent.com/CSC-307-My-Contacts/my-contacts-frontend/develop/docs/UseCaseDiagram.svg)
